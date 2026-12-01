@@ -33,7 +33,8 @@ Here’s the general structure:
 
 ## 📜 Years Covered
 
-- [2025](./2025) *(work in progress)*
+- [2026](./2026) *(work in progress)*
+- [2025](./2025)
 - [2024](./2024)
 - [2023](./2023)
 
@@ -70,4 +71,4 @@ This is a personal repository, but I’m always open to feedback or alternate so
 
 ---
 
-🎉 Happy coding and solving puzzles!
+🎉 Happy coding!
